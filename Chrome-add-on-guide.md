@@ -1,5 +1,5 @@
     Download the add-on: 
-https://github.com/hama3254/Crunchyroll-Downloader-v3.0/releases/tag/v3.5.4
+https://github.com/hama3254/CRD-add-on-for-Chrome/releases
 ![grafik](https://abload.de/img/downloadyljbr.png)
 
     Unpack the zip file
